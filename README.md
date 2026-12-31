@@ -45,6 +45,15 @@ data/companies.csv -> data.js -> search.js -> render.js -> page
 - **Old names can belong to someone else now.** 53 of the 90 old names are the current name of another company, so both are shown and the old name is highlighted.
 - **It all runs in the browser.** 600 rows is a small file, so there is no server to run or pay for.
 
+## Decided against
+
+ChatGPT's early plan suggested these. They were left out to keep the page to one job, finding the right company.
+
+- **Company details page.** The list has 7 fields and the results already show all of them.
+- **Sorting by date or capital.** The best match should stay on top.
+- **Year filter.** A year can be typed with the name: `manthan logistics telangana 2000` finds one company.
+- **Dashboard with charts.** Charts do not help anyone find a company.
+
 ## Limits
 
 - This would not carry over to every company in India as it is. That needs a search index on a server. `search.js` is separate so it could be replaced without touching the page.
@@ -53,4 +62,4 @@ data/companies.csv -> data.js -> search.js -> render.js -> page
 
 ## Credits
 
-Built with Claude. The full chats are in `ai-chats/`. The typeface is Anek Latin by Ek Type (SIL Open Font License, in `fonts/OFL.txt`).
+ChatGPT was used first, for research and development help. Claude then wrote the code and tests in this repository. The full chats are in `ai-chats/`. The typeface is Anek Latin by Ek Type (SIL Open Font License, in `fonts/OFL.txt`).
